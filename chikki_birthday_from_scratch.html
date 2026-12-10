@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fce7f3">
+<title>For Chikki ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--pink:#f8cfe0;--pink2:#ffe8f1;--lav:#ded5ff;--blue:#d8edff;--ink:#55445f;--deep:#795a86;--white:#fffafd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(145deg,#fff0f6,#f0ebff 55%,#e9f6ff);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}.screen{min-height:100svh;padding:34px 18px;display:none;align-items:center;justify-content:center;position:relative;overflow:hidden}.screen.active{display:flex;animation:fade .65s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.wrap{width:min(760px,100%);margin:auto;text-align:center;position:relative;z-index:2}.eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:.72rem;color:#9b7aa9;font-weight:700}
+h1,h2{font-family:'Playfair Display',serif;color:#765b86;margin:12px 0}h1{font-size:clamp(2.8rem,10vw,5.6rem);line-height:1.04}h2{font-size:clamp(2rem,7vw,3.6rem)}p{line-height:1.8;font-size:1rem}.script{font-family:'Great Vibes',cursive;color:#b16d9b;font-size:clamp(3.4rem,12vw,6rem);line-height:1.1}
+.sub{max-width:590px;margin:14px auto 24px}.btn{padding:14px 24px;border-radius:999px;background:linear-gradient(100deg,#edacd0,#c8b8f4);color:#fff;font-weight:700;box-shadow:0 9px 24px #b88bbd55;transition:.2s}.btn:hover{transform:translateY(-2px);filter:saturate(1.1)}.btn.secondary{background:#fff;color:#916d9f;border:1px solid #ead8f1;box-shadow:none}.tiny{font-size:.82rem;color:#987fa0}
+.panel{background:#ffffffb8;backdrop-filter:blur(12px);border:1px solid #fff;border-radius:28px;padding:clamp(22px,5vw,42px);box-shadow:0 18px 55px #987aa522}
+.decor{position:absolute;opacity:.65;pointer-events:none;animation:float 6s ease-in-out infinite;font-size:clamp(1.4rem,5vw,2.5rem)}@keyframes float{50%{transform:translateY(-16px) rotate(8deg)}}
+.progress{position:fixed;top:0;left:0;height:4px;background:#d89bc4;width:0;z-index:20;transition:width .4s}.topbar{position:fixed;top:12px;right:12px;z-index:30;display:flex;gap:8px}.music{background:#ffffffc9;color:#896b98;border:1px solid #fff;border-radius:99px;padding:9px 13px;font-size:.8rem}
+.big-number{font-family:'Playfair Display';font-size:clamp(5rem,25vw,10rem);font-weight:800;color:#b58bd0;text-shadow:5px 7px 0 #f9d8e8;line-height:1;margin:18px}
+.slot{display:inline-flex;align-items:center;justify-content:center;min-width:190px;min-height:150px;background:#fff9;border:2px dashed #d9b9e8;border-radius:30px;margin:12px}
+.wish{font-size:1.05rem;max-width:610px;margin:18px auto}.wish strong{color:#a66f9d}
+.game-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:430px;margin:24px auto}.game-tile{background:#fff;border:2px solid #f2d8e9;border-radius:18px;min-height:88px;font-size:2rem;box-shadow:0 5px 14px #a98db022}.game-tile.done{background:#e8ddff;transform:scale(.96)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:26px auto;max-width:620px}
+.memory-card{height:220px;perspective:1000px;background:transparent;padding:0}.inner{height:100%;width:100%;position:relative;transition:transform .75s;transform-style:preserve-3d}.memory-card.flipped .inner{transform:rotateY(180deg)}.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:20px;overflow:hidden;box-shadow:0 10px 25px #997ba522;border:3px solid #fff}.front{background:linear-gradient(140deg,#ffe0ed,#e4dcff);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:12px}.front .heart{font-size:2.4rem}.front span{font-family:'Playfair Display';font-weight:700;color:#896b9c}.back{transform:rotateY(180deg);background:#fff;display:flex;flex-direction:column}.back img{width:100%;height:145px;object-fit:cover;background:#f7eaf4}.back p{font-size:.82rem;line-height:1.35;margin:7px 8px;color:#775f83}
+.cake{font-size:clamp(6rem,25vw,10rem);margin:8px}.candles{font-size:2.5rem;letter-spacing:8px;margin:0 0 12px}.gift{font-size:clamp(6rem,24vw,10rem);cursor:pointer;display:inline-block;transition:.4s;filter:drop-shadow(0 12px 10px #ad7caa33)}.gift.open{transform:scale(1.12) rotate(-8deg)}.teddy{font-size:5rem;animation:float 3s infinite}.letter{max-width:560px;margin:18px auto;text-align:left;background:#fffdf7;border:1px solid #f3dfc5;border-radius:8px 24px 8px 24px;padding:24px;box-shadow:0 12px 30px #987aa522;display:none}.letter.show{display:block;animation:fade .7s}.letter p{font-family:'Playfair Display',serif;line-height:1.8}
+.pop{position:fixed;pointer-events:none;z-index:50;font-size:25px;animation:pop 1.1s forwards}@keyframes pop{to{transform:translate(var(--x),-150px) rotate(240deg);opacity:0}}
+footer{font-size:.78rem;color:#a58eae;margin-top:26px}
+@media(max-width:480px){.cards{gap:9px}.memory-card{height:190px}.back img{height:120px}.front span{font-size:.9rem}.game-tile{min-height:78px}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="topbar"><button class="music" id="musicBtn" onclick="toggleMusic()">♫ Play music</button></div>
+<div class="decor" style="top:9%;left:7%">✿</div><div class="decor" style="top:20%;right:8%;animation-delay:1s">♡</div><div class="decor" style="bottom:12%;left:9%;animation-delay:2s">✧</div><div class="decor" style="bottom:18%;right:8%;animation-delay:3s">🎀</div>
+
+<section class="screen active" id="s1"><div class="wrap panel">
+<div class="eyebrow">A little surprise made with love</div><div class="script">Hello Chikki!</div>
+<h2 style="font-size:clamp(1.5rem,5vw,2.3rem)">I'm your friend, Yash ♡</h2>
+<p class="sub">Your 21st year is coming to an end, so let's bring it to a beautiful close together.</p>
+<button class="btn" onclick="go(2)">Let's end year 21 ✨</button>
+</div></section>
+
+<section class="screen" id="s2"><div class="wrap">
+<div class="eyebrow">One little chapter ends…</div><h1>Goodbye, 21!</h1>
+<div class="big-number">21</div>
+<p class="sub">Every year leaves behind a few memories. Let's close this chapter with a smile.</p>
+<button class="btn" onclick="go(3)">Close chapter 21 ♡</button>
+</div></section>
+
+<section class="screen" id="s3"><div class="wrap panel">
+<div class="eyebrow">A brand-new chapter awaits</div><h2>Your 22nd journey</h2>
+<div class="slot"><div class="big-number" id="slotNumber">22</div></div>
+<p class="sub" id="loadText">A little magic is loading…</p>
+<button class="btn" id="loadBtn" onclick="startJourney()">Start my 22nd journey ✨</button>
+</div></section>
+
+<section class="screen" id="s4"><div class="wrap panel">
+<div class="eyebrow">Today is all about you</div><div class="script">Happy Birthday</div><h1>Chikki!</h1>
+<p class="wish">May your days always be filled with reasons to smile, your laughter never lose its sparkle, and your kind heart always find the happiness it deserves. May every year ahead bring you beautiful opportunities, unforgettable memories, and countless little moments that make life special. Never let that lovely smile fade, and never let your wonderful charm dim. Keep shining, keep laughing, and keep being wonderfully you. ♡</p>
+<button class="btn" onclick="go(5)">A little game before the memories 🎀</button>
+</div></section>
+
+<section class="screen" id="s5"><div class="wrap panel">
+<div class="eyebrow">Unlock the next surprise</div><h2>Find the hidden hearts</h2>
+<p>Tap the three hearts to unlock your memory box!</p>
+<div class="game-grid" id="heartGame">
+<button class="game-tile" onclick="findHeart(this)">🌷</button><button class="game-tile" onclick="findHeart(this)">✨</button><button class="game-tile" onclick="findHeart(this)">🦋</button>
+<button class="game-tile" onclick="findHeart(this)">💗</button><button class="game-tile" onclick="findHeart(this)">🌙</button><button class="game-tile" onclick="findHeart(this)">🎀</button>
+</div><p class="tiny" id="gameStatus">Hearts found: 0 / 3</p>
+<button class="btn" id="memoryBtn" style="display:none" onclick="go(6)">Open our memories ♡</button>
+</div></section>
+
+<section class="screen" id="s6"><div class="wrap">
+<div class="eyebrow">Little moments, lovely memories</div><h2>Our Memory Box ♡</h2>
+<p class="sub">Tap each card to turn it over. Add your six photos and edit the little notes in the website file.</p>
+<div class="cards" id="memoryCards"></div>
+<button class="btn" onclick="go(7)">Something more special for you ✨</button>
+</div></section>
+
+<section class="screen" id="s7"><div class="wrap panel">
+<div class="eyebrow">Make a wish, Chikki</div><h2>Your birthday cake!</h2>
+<div class="candles" id="flames">🕯️🕯️🕯️</div><div class="cake">🎂</div>
+<p class="sub" id="cakeText">Tap the candles to blow them out!</p>
+<button class="btn" id="blowBtn" onclick="blowCandles()">Blow out the candles 💨</button>
+<div id="wishTimer" style="display:none"><h2 id="timerNum">5</h2><p>Make a birthday wish… ✨</p></div>
+<button class="btn" id="fireBtn" style="display:none" onclick="fireworks()">Celebrate! 🎉</button>
+</div></section>
+
+<section class="screen" id="s8"><div class="wrap panel">
+<div class="eyebrow">A little present, just for you</div><h2>A gift for you 🎁</h2>
+<p>Tap the gift to open your surprise.</p>
+<div class="gift" id="gift" onclick="openGift()">🎁</div>
+<div id="giftReveal" style="display:none"><div class="teddy">🧸</div><p class="tiny">The teddy has a letter for you…</p>
+<div class="letter show"><div class="script" style="font-size:3rem">Dear Chikki,</div>
+<p>You are one of the closest and most special people in my life. I genuinely admire your kindness, your energy, and the way you bring your own sparkle wherever you go. I'm grateful for the laughs, the conversations, and all the little memories we've shared. I hope life gives you every reason to feel proud, loved, and happy. Keep being the wonderful person you are. Wishing you a year full of good surprises, big smiles, and beautiful beginnings.</p>
+<p>With lots of good wishes,<br><strong>Yash ♡</strong></p></div>
+<button class="btn" onclick="go(9)">One last surprise…</button></div>
+</div></section>
+
+<section class="screen" id="s9"><div class="wrap panel">
+<div class="eyebrow">Final level unlocked</div><h2>Catch the floating stars!</h2>
+<p>Tap five stars to finish your birthday mission.</p>
+<div class="game-grid" id="starGame">
+<button class="game-tile" onclick="catchStar(this)">⭐</button><button class="game-tile" onclick="catchStar(this)">🌟</button><button class="game-tile" onclick="catchStar(this)">💫</button>
+<button class="game-tile" onclick="catchStar(this)">✨</button><button class="game-tile" onclick="catchStar(this)">⭐</button><button class="game-tile" onclick="catchStar(this)">🌸</button>
+</div><p class="tiny" id="starStatus">Stars collected: 0 / 5</p>
+<div id="finale" style="display:none"><div class="script">Once again…</div><h1 style="font-size:clamp(2.6rem,9vw,4.8rem)">A VERY, VERY<br>HAPPY BIRTHDAY!</h1><p class="sub">Keep smiling, keep shining, and have the most magical day, Chikki. ♡</p><div style="font-size:3rem">🎀 🎂 🥳 💗</div></div>
+<footer>Made with care by Yash · A little corner of happiness</footer>
+</div></section>
+
+<script>
+// PERSONALISE HERE: replace these six image filenames with the exact names of photos uploaded beside index.html.
+// Example: "memory1.jpg". Keep each photo file in the same GitHub repository folder as index.html.
+const memories = [
+ {photo:"memory1.jpg", note:"A little moment worth keeping ♡"},
+ {photo:"memory2.jpg", note:"Some memories just make you smile."},
+ {photo:"memory3.jpg", note:"A lovely memory, with a lovely person."},
+ {photo:"memory4.jpg", note:"Here's to more laughter and fun!"},
+ {photo:"memory5.jpg", note:"May we make many more memories."},
+ {photo:"memory6.jpg", note:"This one deserves a special place ♡"}
+];
+// You can edit the six notes above and the birthday letter directly in this HTML file.
+let page=1, hearts=0, stars=0, musicOn=false, audioCtx=null, musicTimer=null, noteIndex=0;
+function go(n){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById('s'+n).classList.add('active');page=n;document.getElementById('progress').style.width=((n-1)/8*100)+'%';window.scrollTo({top:0,behavior:'smooth'});if(n===6)renderCards();}
+function startJourney(){const el=document.getElementById('slotNumber'),txt=document.getElementById('loadText'),btn=document.getElementById('loadBtn');btn.disabled=true;btn.textContent='Loading…';let i=0;const vals=['08','14','19','21','22'];const t=setInterval(()=>{el.textContent=vals[i%vals.length];i++;if(i>14){clearInterval(t);el.textContent='22';txt.textContent='Your next chapter starts now. Make it unforgettable!';btn.textContent='Enter your 22nd year ♡';btn.disabled=false;btn.onclick=()=>go(4);}},130);}
+function findHeart(b){if(b.classList.contains('done'))return;b.classList.add('done');b.textContent='💖';hearts++;document.getElementById('gameStatus').textContent=`Hearts found: ${hearts} / 3`;if(hearts>=3)document.getElementById('memoryBtn').style.display='inline-block';}
+function renderCards(){const c=document.getElementById('memoryCards');if(c.dataset.ready)return;c.dataset.ready='1';memories.forEach((m,i)=>{const card=document.createElement('button');card.className='memory-card';card.setAttribute('aria-label','Flip memory card '+(i+1));card.innerHTML=`<div class="inner"><div class="face front"><div class="heart">💗</div><span>Memory ${i+1}</span><small class="tiny">Tap to reveal</small></div><div class="face back"><img src="${m.photo}" alt="Memory ${i+1}" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#ffe0ed,#e4dcff)'"><p>${m.note}</p></div></div>`;card.onclick=()=>card.classList.toggle('flipped');c.appendChild(card);});}
+function blowCandles(){document.getElementById('flames').textContent='';document.getElementById('cakeText').textContent='Candles blown out! Now make your wish…';document.getElementById('blowBtn').style.display='none';const w=document.getElementById('wishTimer');w.style.display='block';let n=5;document.getElementById('timerNum').textContent=n;const t=setInterval(()=>{n--;document.getElementById('timerNum').textContent=n;if(n<=0){clearInterval(t);document.getElementById('timerNum').textContent='✨';document.getElementById('fireBtn').style.display='inline-block';}},1000);}
+function fireworks(){for(let i=0;i<42;i++){const e=document.createElement('div');e.className='pop';e.textContent=['🎉','✨','🎊','💖','⭐'][i%5];e.style.left=(10+Math.random()*80)+'vw';e.style.top=(30+Math.random()*45)+'vh';e.style.setProperty('--x',(Math.random()*180-90)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),1200);}setTimeout(()=>go(8),1100);}
+function openGift(){document.getElementById('gift').classList.add('open');document.getElementById('gift').textContent='🎀';document.getElementById('giftReveal').style.display='block';}
+function catchStar(b){if(b.classList.contains('done'))return;b.classList.add('done');b.textContent='💖';stars++;document.getElementById('starStatus').textContent=`Stars collected: ${stars} / 5`;if(stars>=5){document.getElementById('finale').style.display='block';for(let i=0;i<55;i++){const e=document.createElement('div');e.className='pop';e.textContent=['🎉','💗','✨','🎊'][i%4];e.style.left=(Math.random()*100)+'vw';e.style.top=(25+Math.random()*55)+'vh';e.style.setProperty('--x',(Math.random()*160-80)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),1300);}}}
+function toggleMusic(){if(musicOn){if(audioCtx)audioCtx.suspend();musicOn=false;document.getElementById('musicBtn').textContent='♫ Play music';return;}try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();audioCtx.resume();musicOn=true;document.getElementById('musicBtn').textContent='♫ Pause music';playNotes();}catch(e){document.getElementById('musicBtn').textContent='Music unavailable';}}
+function playNotes(){if(!musicOn)return;const notes=[523.25,659.25,783.99,659.25,587.33,698.46,783.99,698.46];const now=audioCtx.currentTime;for(let i=0;i<notes.length;i++){const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=notes[(noteIndex+i)%notes.length];gain.gain.setValueAtTime(0,now+i*.42);gain.gain.linearRampToValueAtTime(.035,now+i*.42+.05);gain.gain.exponentialRampToValueAtTime(.001,now+i*.42+.38);osc.connect(gain);gain.connect(audioCtx.destination);osc.start(now+i*.42);osc.stop(now+i*.42+.4);}noteIndex=(noteIndex+notes.length)%notes.length;musicTimer=setTimeout(playNotes,notes.length*420);}
+</script>
+</body></html>
